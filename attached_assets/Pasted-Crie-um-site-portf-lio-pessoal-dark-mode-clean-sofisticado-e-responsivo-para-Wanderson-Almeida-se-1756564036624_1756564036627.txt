@@ -1,0 +1,190 @@
+Crie um site portfólio pessoal dark mode, clean, sofisticado e responsivo para Wanderson Almeida, seguindo integralmente este PRD. O site deve apresentar Wanderson como profissional de alto nível, demonstrar habilidades técnicas e criativas, exibir projetos detalhados em estilo case study, e proporcionar navegação fluida, memorável e interativa. Deve ser escalável para futuras expansões (blog, novos projetos, SEO).
+
+🌈 Estilo e Identidade Visual:
+
+Dark mode fixo em todas as páginas.
+
+Fundo 3D interativo (Three.js ou R3F).
+
+Tipografia moderna e clara, títulos fortes, textos legíveis.
+
+Paleta de cores: fundo #0D0D0D, texto primário #FFFFFF, secundário #AAAAAA, destaque em azul/laranja/roxo.
+
+Animações: scroll reveal, transições suaves entre páginas, micro-animações em hover e depoimentos.
+
+Inspiração visual: Tamal Sen
+.
+
+🗂 Estrutura de Páginas:
+
+Home (Landing Page)
+
+Hero com fundo 3D interativo.
+
+Nome: Wanderson Almeida
+
+Título: Engenheiro de Software, Desenvolvedor de Front-end e Aplicativos
+
+Tagline profissional + CTA
+
+Destaques de projetos com mockups fictícios
+
+Link rápido para contato
+
+Sobre Mim
+
+Apresentação curta
+
+Timeline acadêmica/profissional
+
+Soft skills e diferencial de mercado
+
+Skills & Ferramentas
+
+Lista de ferramentas com ícones e hover interativo
+
+Competências técnicas
+
+Portfólio (Grid/Listagem)
+
+Cards de projetos com hover animado e clique para case study
+
+Página do Projeto (Case Study)
+
+Hero com imagem/mockup
+
+Objetivo, desafios, soluções, processo visual, tecnologias usadas
+
+Galeria de imagens
+
+Resultados e impacto
+
+Seção “Next Project” totalmente funcional:
+
+Botão visível no canto da página ou em posição similar ao exemplo enviado.
+
+Permite navegar para o próximo projeto ciclicamente (último projeto → primeiro projeto).
+
+Navegação rápida e responsiva em desktop e mobile.
+
+Integração com a estrutura dinâmica do site: quando novos projetos forem adicionados, o botão se atualiza automaticamente.
+
+Depoimentos
+
+6 depoimentos fictícios, nome, cargo/empresa, avatar, texto ≤ 280 caracteres
+
+Layout carrossel mobile / grid desktop
+
+Contato
+
+Formulário: Nome, Email, Mensagem
+
+Integração email: wandersonsa1110@gmail.com
+ (Nodemailer/SendGrid) + auto-resposta
+
+Botão WhatsApp: +55 85 8906-9392, mensagem pré-preenchida
+
+Footer
+
+Links rápidos, copyright
+
+Redes sociais:
+
+Instagram: https://www.instagram.com/yo.almeidaxyz/
+
+GitHub: https://github.com/wanderson-xyz
+
+LinkedIn: https://www.linkedin.com/in/wandersonalmeidadev/
+
+Blog (futuro)
+
+Lista de artigos, página individual
+
+FAQ
+
+Perguntas frequentes em acordeão
+
+⚙ Requisitos Técnicos:
+
+Next.js full-stack com compatibilidade total para deploy no Vercel.
+
+Serverless functions para backend (envio de email, API routes).
+
+Assets 3D e imagens dentro de public/ para evitar erros de build.
+
+Scripts de build compatíveis com Vercel:
+
+"build": "next build",
+"start": "next start"
+
+
+Fallback e logging para rotas dinâmicas (Next Project, case study) caso backend temporariamente offline.
+
+Responsividade mobile-first (breakpoints 320px, 768px, 1024px, 1440px+).
+
+Lazy loading, compressão gzip/brotli, imagens next/image (WebP/AVIF).
+
+🔍 SEO Profissional Integrado:
+
+Meta tags e Open Graph:
+
+<title>Wanderson Almeida – Portfólio de Engenheiro de Software</title>
+<meta name="description" content="Portfólio de Wanderson Almeida: projetos de software, front-end e apps em destaque." />
+<meta name="robots" content="index, follow" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="Wanderson Almeida – Portfólio de Engenheiro de Software" />
+<meta property="og:description" content="Portfólio de Wanderson Almeida: projetos de software, front-end e apps em destaque." />
+<meta property="og:image" content="URL_DA_IMAGEM_DE_DESTAQUE" />
+<meta property="og:url" content="URL_DO_SITE" />
+<meta name="twitter:card" content="summary_large_image" />
+
+
+URLs amigáveis: /sobre-mim, /portfolio/nome-do-projeto, /contato.
+
+Sitemap.xml na raiz do site com todas as páginas importantes.
+
+robots.txt em public/ permitindo indexação e referenciando o sitemap.
+
+H1/H2/H3 estruturados com palavras-chave estratégicas (ex.: “portfólio”, “projetos de software”, “eng. de software”).
+
+Preparado para blog futuro com artigos curtos e relevantes.
+
+Garantir performance e mobile-first (otimização de imagens, minificação de CSS/JS, cache).
+
+✅ Critérios de Sucesso:
+
+Carregamento <2,5s desktop / <4s mobile (Lighthouse).
+
+Lighthouse ≥90 em SEO, Performance, Acessibilidade e Boas Práticas.
+
+Formulário envia email com confirmação <30s.
+
+Botão WhatsApp abre conversa com mensagem pré-definida.
+
+Next Project funciona ciclicamente.
+
+Depoimentos responsivos.
+
+Site deployável no Vercel sem erros de backend.
+
+📆 Roadmap:
+
+Semanas 1–2: identidade visual + wireframes
+
+Semanas 3–4: desenvolvimento páginas estáticas
+
+Semanas 5–6: páginas dinâmicas de projetos
+
+Semana 7: integrações + depoimentos
+
+Semana 8: testes responsividade, SEO, performance
+
+Semana 9: deploy final (Vercel)
+
+🌟 Instrução Final para Replit AI:
+Crie o site totalmente funcional, seguindo este PRD, com conteúdo fictício para projetos inicialmente, dark mode fixo, animações, fundo 3D e SEO profissional completo. Prepare a estrutura para fácil substituição de projetos reais futuramente e garanta deploy sem erros no Vercel, incluindo backend serverless, fallback de rotas e logging.
+
+Site de referência: https://tamalsen.dev/
+
+Em anexo está o design do figma.

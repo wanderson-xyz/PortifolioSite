@@ -1,0 +1,67 @@
+Ajustar o layout do site para que fique conforme os designs do Figma e as especificações do PRD. O design atual no Replit não segue as instruções e precisa de ajustes significativos nas cores, tipografia, animações e estrutura para alinhar-se ao esperado.
+
+1. Dark Mode e Cores:
+
+Aplicar o tema de dark mode fixo em todas as páginas, com fundo preto (#0D0D0D) e texto primário em branco (#FFFFFF).
+
+O fundo interativo 3D, com animações dinâmicas (utilizando Three.js ou R3F), deve ser visível em todas as páginas, especialmente na home.
+
+Ajustar os destaques de cores para incluir as cores especificadas: azul, laranja e roxo, para botões e links.
+
+2. Tipografia:
+
+Utilizar tipografia moderna e clara conforme especificado no PRD.
+
+Títulos principais devem ser grandes e ousados, com um contraste forte para destacá-los.
+
+O texto secundário deve ser legível e claro, com uma boa hierarquia visual entre os títulos, subtítulos e parágrafos.
+
+3. Home Page:
+
+O hero section (topo da página) deve ter o nome "Wanderson Almeida" em destaque, com a tagline "Engenheiro de Software, Desenvolvedor de Front-end e Aplicativos".
+
+O fundo deve ter uma animação interativa 3D, conforme o design no Figma, com transições suaves de cor.
+
+O botão "Ver Projetos" e o "Entre em Contato" devem estar visíveis e alinhados, com animações suaves e interativas.
+
+4. Seção Sobre:
+
+A seção "Sobre" deve ter a foto e o texto de apresentação de Wanderson, conforme mostrado nos designs. O layout de timeline para experiência profissional deve ser mantido, com cards interativos para cada experiência (como está no Figma).
+
+Ajustar a tipografia para garantir legibilidade e destacar as informações mais importantes.
+
+5. Seção de Habilidades e Ferramentas:
+
+A seção "Skills & Ferramentas" deve mostrar ícones interativos, com hover para detalhes adicionais.
+
+As ferramentas e competências devem ser organizadas de forma clara, com agrupamento para Frontend, Mobile Development, Backend & Database.
+
+6. Animações:
+
+As animações devem ser suaves e modernas, com scroll reveal, transições entre seções e micro-animações em hover (especialmente nos botões e cards).
+
+Garantir que o efeito de hover seja responsivo e sutil.
+
+7. Responsividade:
+
+O layout deve ser mobile-first, com a estrutura de breakpoints definida no PRD: 320px, 768px, 1024px, 1440px+.
+
+Ajustar o grid de projetos e as seções de habilidades para que fiquem bem posicionadas em telas menores, sem perder a clareza ou legibilidade.
+
+8. Navegação:
+
+A barra de navegação deve ser fixa no topo, com links visíveis e interativos, utilizando a paleta de cores especificada.
+
+Adicionar um botão de WhatsApp fixo na tela, com uma mensagem pré-preenchida para facilitar o contato.
+
+9. SEO e Performance:
+
+Garantir que o site esteja otimizado para SEO, com meta tags, títulos H1/H2/H3 claros e estruturados.
+
+Implementar lazy loading para as imagens e compressão de arquivos (gzip/brotli) para garantir tempos de carregamento rápidos.
+
+10. Correções Visuais:
+
+Corrigir qualquer discrepância nas cores ou tipografia que esteja aparecendo de maneira diferente do esperado.
+
+Ajustar o fundo e os elementos interativos para garantir uma navegação fluida e visualmente agradável.
